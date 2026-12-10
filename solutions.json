@@ -1,0 +1,135 @@
+{
+  "hibiscus_healthy": {
+    "disease": "Healthy Hibiscus",
+    "symptoms": "No disease detected.",
+    "organic_control": "-",
+    "chemical_control": "-",
+    "prevention": "Continue regular watering, balanced feeding and weekly monitoring."
+  },
+  "hibiscus_leaf_spot": {
+    "disease": "Cercospora Leaf Spot",
+    "symptoms": "Brown to grey circular spots, often with a yellow halo; severe cases cause leaf drop.",
+    "organic_control": "Remove and destroy infected leaves; avoid overhead watering; improve airflow.",
+    "chemical_control": "Copper-based or other recommended fungicide. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Water at the base in the morning; avoid crowding plants; clear fallen leaves."
+  },
+  "hibiscus_powdery_mildew": {
+    "disease": "Powdery Mildew",
+    "symptoms": "White powdery coating on leaves, buds and young shoots; leaves may curl.",
+    "organic_control": "Neem oil spray; remove badly affected parts; increase sunlight and airflow.",
+    "chemical_control": "Sulphur-based or recommended fungicide. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Avoid dense planting and high humidity; do not over-fertilise with nitrogen."
+  },
+  "hibiscus_pest_damage": {
+    "disease": "Pest Damage (aphids / whitefly / mealybugs)",
+    "symptoms": "Curled or distorted leaves, sticky honeydew, sooty mould, white cottony clusters or tiny insects under leaves.",
+    "organic_control": "Spray with water jet, neem oil or insecticidal soap; wipe mealybugs with soapy cloth; encourage natural predators.",
+    "chemical_control": "Recommended insecticide only if infestation is severe. Product and dosage: <fill from KVK/ICAR source>",
+    "prevention": "Inspect leaf undersides weekly; remove heavily infested shoots; avoid excess nitrogen."
+  },
+  "hibiscus_chlorosis": {
+    "disease": "Chlorosis (yellowing / nutrient deficiency)",
+    "symptoms": "Yellowing leaves, often with green veins; stunted growth. Usually a nutrient or watering problem, not an infection.",
+    "organic_control": "Check drainage and avoid waterlogging; apply compost or well-rotted manure.",
+    "chemical_control": "Micronutrient (iron / magnesium) supplement based on soil test. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Maintain proper soil pH, good drainage and regular balanced feeding."
+  },
+  "marigold_healthy": {
+    "disease": "Healthy Marigold",
+    "symptoms": "No disease detected.",
+    "organic_control": "-",
+    "chemical_control": "-",
+    "prevention": "Continue regular watering, full sun and weekly monitoring."
+  },
+  "marigold_alternaria_leaf_spot": {
+    "disease": "Alternaria Leaf Spot / Flower Blight",
+    "symptoms": "Dark brown spots with concentric rings on leaves; blighted flower petals; leaf drying.",
+    "organic_control": "Remove infected leaves and flowers; avoid wetting foliage; rotate crops.",
+    "chemical_control": "Recommended fungicide (e.g. mancozeb-type). Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Use disease-free seedlings; ensure spacing and drainage; avoid late-evening watering."
+  },
+  "marigold_powdery_mildew": {
+    "disease": "Powdery Mildew",
+    "symptoms": "White powdery coating on leaves and stems.",
+    "organic_control": "Neem oil spray; remove badly affected leaves.",
+    "chemical_control": "Sulphur-based fungicide. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Avoid high humidity and dense planting; ensure sunlight."
+  },
+  "marigold_spider_mite_damage": {
+    "disease": "Spider Mite Damage",
+    "symptoms": "Fine stippling or bronzing on leaves, fine webbing on undersides, leaves drying in hot, dry weather.",
+    "organic_control": "Spray water on leaf undersides; neem oil or insecticidal soap; raise humidity around plants.",
+    "chemical_control": "Recommended miticide only if severe. Product and dosage: <fill from KVK/ICAR source>",
+    "prevention": "Inspect regularly in hot dry spells; avoid water stress and dust build-up."
+  },
+  "marigold_wilt": {
+    "disease": "Wilt (Fusarium / root rot related)",
+    "symptoms": "Sudden drooping and yellowing of the whole plant, browning at stem base or roots.",
+    "organic_control": "Remove and destroy affected plants; improve drainage; use Trichoderma-enriched compost.",
+    "chemical_control": "Recommended soil drench / fungicide. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Crop rotation; well-drained soil; avoid overwatering; use healthy seedlings."
+  },
+  "marigold_alternaria_leaf_blight": {
+    "disease": "Alternaria Leaf Blight (Marigold)",
+    "symptoms": "Dark brown spots, often with concentric rings, on leaves; leaves dry and drop; flowers can blight.",
+    "organic_control": "Remove and destroy infected leaves and flowers; avoid wetting foliage; improve spacing and airflow; rotate crops.",
+    "chemical_control": "Recommended fungicide such as a mancozeb-type product. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Water at the base in the morning; use disease-free seedlings; clear plant debris after the season."
+  },
+  "marigold_pest_damage": {
+    "disease": "Pest Damage (Marigold)",
+    "symptoms": "Chewed, stippled, curled or distorted leaves; visible insects, webbing or sticky residue.",
+    "organic_control": "Inspect leaf undersides; spray with water jet, neem oil or insecticidal soap; remove heavily infested shoots.",
+    "chemical_control": "Insecticide or miticide only if infestation is severe. Product and Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Check plants weekly; avoid excess nitrogen; keep area weed-free; encourage natural predators."
+  },
+  "hibiscus_mild_edge_damage": {
+    "disease": "Mild Leaf Edge Damage (Hibiscus)",
+    "symptoms": "Browning or scorching along leaf margins, usually mild. Often linked to heat, wind, salt or irregular watering rather than infection.",
+    "organic_control": "Water evenly; mulch; flush the soil if salt build-up is suspected; trim damaged edges.",
+    "chemical_control": "Usually not needed. If a nutrient problem is confirmed, use a balanced fertiliser. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Protect from strong sun and wind; keep consistent watering; avoid over-fertilising."
+  },
+  "hibiscus_early_mild_spotting": {
+    "disease": "Early Mild Leaf Spotting (Hibiscus)",
+    "symptoms": "A few small spots on leaves, an early stage that may develop into leaf spot disease.",
+    "organic_control": "Remove spotted leaves early; avoid overhead watering; improve airflow.",
+    "chemical_control": "Fungicide only if spots keep spreading. Product and Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Water at the base in the morning; clear fallen leaves; avoid crowding."
+  },
+  "hibiscus_citrus_spot": {
+    "disease": "Spot Disease (labelled 'Citruspot' in the dataset)",
+    "symptoms": "Distinct leaf spots as labelled in the source dataset. Confirm the exact cause with a plant pathologist.",
+    "organic_control": "Remove and destroy affected leaves; avoid wetting foliage; improve airflow.",
+    "chemical_control": "Recommended fungicide if the spread continues. Product and Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Water at the base; clear fallen leaves; keep plants uncrowded."
+  },
+  "hibiscus_slidely_disease": {
+    "disease": "Leaf Disease (labelled 'Slidely' in the dataset)",
+    "symptoms": "Visible leaf damage as labelled in the source dataset. Confirm the exact cause with a plant pathologist.",
+    "organic_control": "Remove badly affected leaves; improve airflow; avoid overhead watering.",
+    "chemical_control": "Consult your local KVK / agriculture officer for the right product. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Regular monitoring; good drainage and hygiene."
+  },
+  "hibiscus_fungal_infected": {
+    "disease": "Fungal Infection (Hibiscus)",
+    "symptoms": "Spots, patches or coating on leaves typical of fungal infection; may spread in humid weather.",
+    "organic_control": "Remove and destroy infected leaves; neem oil spray; increase sunlight and airflow.",
+    "chemical_control": "Recommended fungicide. Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Avoid high humidity and dense planting; water at the base in the morning."
+  },
+  "hibiscus_senescent": {
+    "disease": "Senescent (Ageing) Leaves (Hibiscus)",
+    "symptoms": "Natural yellowing and browning of old leaves. Usually not a disease.",
+    "organic_control": "Remove old leaves; no treatment normally needed.",
+    "chemical_control": "-",
+    "prevention": "Regular feeding and watering; watch for yellowing on young leaves, which is a different problem."
+  },
+  "hibiscus_wrinkled": {
+    "disease": "Wrinkled / Distorted Leaves (Hibiscus)",
+    "symptoms": "Crinkled or puckered leaves, often from sap-sucking pests (mites, thrips, whitefly) or growth stress.",
+    "organic_control": "Check leaf undersides for pests; spray neem oil or insecticidal soap; remove badly distorted shoots.",
+    "chemical_control": "Miticide / insecticide only if pests are confirmed. Product and Dosage: follow the product label or your local KVK / agriculture officer.",
+    "prevention": "Weekly inspection; avoid excess nitrogen; keep plants well watered."
+  }
+}
