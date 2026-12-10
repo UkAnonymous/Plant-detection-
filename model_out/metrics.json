@@ -1,0 +1,21 @@
+{
+  "cv_accuracy": 0.9,
+  "cv_folds": 5,
+  "C": 0.1,
+  "train_accuracy_on_seen_images": 1.0,
+  "images_per_class": {
+    "hibiscus_citrus_spot": 5,
+    "hibiscus_early_mild_spotting": 5,
+    "hibiscus_fungal_infected": 5,
+    "hibiscus_healthy": 5,
+    "hibiscus_mild_edge_damage": 5,
+    "marigold_alternaria_leaf_blight": 5,
+    "marigold_healthy": 5,
+    "marigold_pest_damage": 5
+  },
+  "total_images": 40,
+  "threshold": 0.5,
+  "accepted_at_threshold": 0.95,
+  "accuracy_when_accepted": 0.9211,
+  "tensorflow": "2.21.0"
+}

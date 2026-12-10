@@ -1,0 +1,16 @@
+5-fold cross-validated accuracy: 0.900
+
+                                 precision    recall  f1-score   support
+
+           hibiscus_citrus_spot      0.800     0.800     0.800         5
+   hibiscus_early_mild_spotting      0.833     1.000     0.909         5
+       hibiscus_fungal_infected      0.800     0.800     0.800         5
+               hibiscus_healthy      1.000     0.800     0.889         5
+      hibiscus_mild_edge_damage      0.800     0.800     0.800         5
+marigold_alternaria_leaf_blight      1.000     1.000     1.000         5
+               marigold_healthy      1.000     1.000     1.000         5
+           marigold_pest_damage      1.000     1.000     1.000         5
+
+                       accuracy                          0.900        40
+                      macro avg      0.904     0.900     0.900        40
+                   weighted avg      0.904     0.900     0.900        40
